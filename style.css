@@ -45,28 +45,6 @@ html{
   width: calc((100% - 60px) / 4);
   box-sizing: border-box;
 }
-@media (max-width: 1100px) {
-  .grid-sizer,
-  .widget {
-    width: calc((100% - 40px) / 3);
-  }
-}
-
-/* Tablets: 2 columns */
-@media (max-width: 800px) {
-  .grid-sizer,
-  .widget {
-    width: calc((100% - 20px) / 2);
-  }
-}
-
-/* Mobile: 1 column */
-@media (max-width: 500px) {
-  .grid-sizer,
-  .widget {
-    width: 100%;
-  }
-}
 .widget {
   width: calc((100% - 60px) / 4);
   box-sizing: border-box;
@@ -204,4 +182,34 @@ p {
 
 .white{
   color: white;
+}
+@media (max-width: 1100px) {
+  .grid-sizer,
+  .widget {
+    width: calc((100% - 40px) / 3);
+  }
+}
+
+/* Tablets: 2 columns */
+@media (max-width: 800px) {
+  .grid-sizer,
+  .widget {
+    width: calc((95% - 20px) / 2);
+  }
+}
+
+/* Mobile: 1 column */
+@media (max-width: 500px) {
+  .dashboard {
+    padding: 10px;
+  }
+
+  .grid-sizer,
+  .widget {
+    width: 95%;
+  }
+
+  .widget {
+    margin-bottom: 15px;
+  }
 }
